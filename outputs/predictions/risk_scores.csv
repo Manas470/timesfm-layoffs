@@ -1,0 +1,6 @@
+Company,Risk Score (12m),Predicted Layoffs 3m,Predicted Layoffs 6m,Predicted Layoffs 12m,90th Pct 12m,10th Pct 12m
+Google,3.06,1517,2843,6189,40258,0
+Amazon,2.0,1258,3343,6415,70516,0
+Meta,1.3,15,3388,7494,58906,0
+Netflix,1.22,44,120,213,1238,0
+Apple,0.91,67,184,324,2161,0
